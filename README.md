@@ -94,10 +94,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=K-ARIVAZHAGAN&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 </p>
 
----
-
-
----
 
 ## 🤝 Connect With Me
 
