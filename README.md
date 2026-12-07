@@ -96,11 +96,6 @@
 
 ---
 
-## 🚀 Featured Project
-
-| Project | What it does | Stack |
-|---|---|---|
-| [agentcore-strands-customer-support](https://github.com/K-ARIVAZHAGAN/agentcore-strands-customer-support) | AI customer-support agent built with Strands Agents and deployed on AWS Bedrock AgentCore | Python · AWS Bedrock · AgentCore · Strands |
 
 ---
 
